@@ -1,5 +1,7 @@
 Welcome to the ef-core-lazy-loading wiki!
 
+The purpose of this repository is to do a performance analysis of the lazy loading features in EF Core 2.1. 
+
 Here's the queries that get executed when hitting /api/students endpoint
 
 ```
